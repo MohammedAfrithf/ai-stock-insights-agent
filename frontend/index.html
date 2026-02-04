@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Stock Insights Agent</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+      padding: 40px;
+    }
+    textarea, input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    button {
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+        #response {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    line-height: 1.6;
+    }
+
+    #response table {
+    width: 100%;
+    border-collapse: collapse;
+    }
+
+    #response th, #response td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    }
+
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+  <h2>📊 AI Stock Insights Agent</h2>
+
+  <input id="stock" placeholder="Stock Symbol (e.g. TCS)" />
+  <textarea id="question" placeholder="Ask your question..."></textarea>
+
+  <button onclick="analyze()">Analyze</button>
+
+  <div id="response"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

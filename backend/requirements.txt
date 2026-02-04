@@ -1,0 +1,8 @@
+langchain 
+langgraph
+langchain-community 
+langchain-groq
+python-dotenv
+pydantic
+flask
+flask_cors
